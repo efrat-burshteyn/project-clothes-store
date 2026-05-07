@@ -1,0 +1,67 @@
+<!DOCTYPE html>                                   
+<html lang="he" dir="rtl">      <!-- מגדיר את שפת הדף כעברית (he) וכיוון הקריאה כמימין לשמאל -->               
+<head>
+ <meta charset="UTF-8"> 
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title> דף הבית </title>         <!--כותרת הדף: הטקסט שמופיע בלשונית הדפדפן. -->
+ <link rel="stylesheet" href="styles/all.css"><!--קישור לדף עיצוב שחל על כל העמודים חוץ מאחד-->
+ <link rel="stylesheet" href="styles/home.css"><!--קישור לדף עיצוב של עמוד זה בלבד-->
+ <link rel="shortcut icon" href="1 (2).jpg" type="image/x-icon"><!--איקון--> 
+
+</head>
+<body>
+
+ <header class="header-container"><!--מיצג את החלק העליון של הדף-->
+ <div class="logo-section"><!--מיכל ללוג-->
+ <a href="home.html"><!--קישור: הופך את הלוגו ללחיץ, מוביל לדף הבית-->
+ <img src="files/picture/logo/logo.png" alt="לוגו חנות בגדי תינוקות">
+ </a>
+ </div>
+<div class="nav-bar">    <!--מיכל לסרגל הניווט-->
+ <nav>             <!--אלמנט סמנטי: מכיל קישורי ניווט ראשיים (Navigation)-->
+ <ul><!--רשימה לא מסודרת: משמשת ליצירת רשימת קישורי הניווט-->
+    <!--כל קישור מכיל בתוכו : מסתיר את האימוג'י מקוראי מסך (נגישות) -->
+ <li><a href="home.html"><span aria-hidden="true">🏠</span> דף הבית</a></li>   <!--קישור לדף הבית)-->
+ <li><a href="pages/about.html"><span aria-hidden="true">📜</span> אודות</a></li>  <!--קישור לדף אודות)-->
+ <li><a href="pages/prodects1.html"><span aria-hidden="true">👕</span> מוצרי בנים</a></li>  <!--קישור לדף מוצרי בנים)-->
+<li><a href="pages/products2.html"><span aria-hidden="true">👗</span> מוצרי בנות</a></li>  <!--קישור לדף מוצרי בנות)-->
+ <li><a href="pages/size.html"><span aria-hidden="true">📏</span> טבלת מידות</a></li>  <!--קישור לדף טבלת מידות)-->
+ <li><a href="pay.html"><span aria-hidden="true">✍️</span> הרשמה</a></li><!--קישור לדף הרשמה)-->
+ </nav>
+ </div>
+ </header>
+
+ <main class="main-content"><!--מייצג את התוכן העיקרי-->
+ <div class="hero-slider-container"><!--מיכל עוטף לכל המצגת-->
+ <div class="hero-slider"><!--משמש לאפקט הגלילה באמצעות CSS-->
+<!--אלמנטים המייצגים תמונות בשקף. התמונה מוכנסת באמצעות CSS background-image-->
+ <div class="slide-image"></div> <!--תמונת רקע ראשונה-->
+<div class="slide-image"></div> <!--תמונת רקע שנייה-->
+<div class="slide-image"></div> <!--תמונת רקע שלישית-->
+ <div class="slide-image"></div><!--תמונת רקע רביעית-->
+
+</div>
+ </div>
+
+
+
+ 
+
+
+ <h1>ברוכים הבאים ל Babies!</h1>
+ <p>
+ מבחר ענק של בגדי תינוקות וילדים איכותיים, נוחים ומעוצבים. אנו מציעים מגוון רחב של פריטים מגיל לידה ועד גיל 3, תוך שמירה על סטנדרטים גבוהים של בד ונוחות. היכנסו לדפי המוצרים והתרשמו!
+ </p>
+
+ </main>
+
+
+<footer class="footer"> <!-- מייצג את החלק התחתון של הדף -->
+ <p>שעות פתיחה: א'-ה' 09:00-18:00 | ו' 08:30-11:00</p>
+ <p>כתובת: רחוב התינוק השמח 18, עיר המתוקים</p>
+ <p><a href="pages/about.html">לפרטים נוספים עלינו לחצו כאן</a></p>
+ <p>&copy כל הזכויות שמורות.</p>
+ </footer>
+
+</body>
+</html>

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>הרשמה ותשלום</title> <!--כותרת הדף: הטקסט שמופיע בלשונית הדפדפן. -->
+    <link rel="stylesheet" href="../styles/all.css"><!--קישור לדף עיצוב שחל על כל העמודים חוץ מאחד-->
+    <link rel="stylesheet" href="../styles/pay.css"><!--קישור לדף עיצוב של עמוד זה בלבד-->
+     <link rel="shortcut icon" href="../1 (2).jpg" type="image/x-icon"><!--איקון--> 
+   <!--כנ"ל בדף הבית-->    
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="logo-section">
+            <a href="../home.html">
+                <img src="../files/picture/logo/logo.png" alt="לוגו חנות בגדי תינוקות">
+            </a>
+        </div>
+<div class="nav-bar">
+            <nav>
+                <ul>
+                    <li><a href="../home.html"><span aria-hidden="true">🏠</span> דף הבית</a></li>
+                    <li><a href="about.html"><span aria-hidden="true">📜</span> אודות</a></li>
+                    <li><a href="prodects1.html"><span aria-hidden="true">👕</span> מוצרי בנים</a></li>
+                    <li><a href="products2.html"><span aria-hidden="true">👗</span> מוצרי בנות</a></li>
+                    <li><a href="size.html"><span aria-hidden="true">📏</span> טבלת מידות</a></li> 
+                    <li><a href="pay.html"><span aria-hidden="true">✍️</span> הרשמה</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <form class="registration-form" action="end.html"><!--מגדיר לאן ישלח  הטופס-->
+            <h2>✍️ טופס הרשמה ופרטי הזמנה</h2>
+
+          <h3>פרטים אישיים</h3>
+<div class="form-group"><!--משמשלעיצוב אחיד שלשדה הקלט והתווית שלו-->
+    <label>שם מלא:<!--מקשר את הטקסט לשדה-->
+        <input type="text" name="full-name" required><!--חובה למלאות-->
+    </label>
+</div>
+<div class="form-group">
+    <label>כתובת דוא"ל:
+        <input type="email" name="email" required>
+    </label>
+</div>
+<div class="form-group">
+    <label>טלפון:
+        <input type="tel" name="phone">
+    </label>
+</div>
+
+<h3>פרטי משלוח</h3>
+<div class="form-group">
+    <label>כתובת מלאה (עיר רחוב ומספר):
+        <input type="text" name="address" required>
+    </label>
+</div>
+
+<h3>פרטי תשלום</h3>
+<div class="form-group">
+    <label>מספר אשראי:
+        <input type="text" name="card" required>
+    </label>
+</div>
+<div class="form-group">
+    <label>תאריך:
+        <input type="date" name="date" required>
+    </label>
+</div>
+<div class="form-group">
+    <label>CVV / CVC:
+        <input type="text" name="cvv-number" maxlength="4" required>
+    </label>
+</div>
+            <h3>סיכום הזמנה</h3>
+            <h4>בגדי בנים</h4>
+<div class="form-group">
+    <label>פריט נבחר (דוגמה):</label>
+    <select name="product-name"><!--שדה בחירה-->
+        <option value="none">בחר פריט...</option>
+        <option value="B770">B770</option>
+        <option value="B771">B771</option>
+        <option value="B780">B780</option>
+        <option value="B781">B781</option>
+        <option value="B738">B738</option>
+        <option value="B739">B739</option>
+        <option value="B740">B740</option>
+        <option value="B741">B741</option>
+        <option value="B742">B742</option>
+        <option value="B743">B743</option>
+        <option value="B744">B744</option>
+    </select>
+</div>
+<div class="form-group">
+    <label>כמות:</label>
+    <input type="number" name="quantity" min="0" value="1">
+    </div>
+<h4>בגדי בנות</h4>
+<div class="form-group">
+    <label>פריט נבחר (דוגמה):</label>
+    <select name="product-name">
+        <option value="none">בחר פריט...</option>
+        <option value="blue-pants">G070</option>
+        <option value="blue-pants">G101</option>
+        <option value="blue-pants">G110</option>
+        <option value="blue-pants">G205</option>
+        <option value="blue-pants">G310</option>
+        <option value="blue-pants">G402</option>
+        <option value="blue-pants">G505</option>
+        <option value="blue-pants">G600</option>
+        <option value="blue-pants">G601</option>
+        <option value="blue-pants">G650</option>
+        <option value="blue-pants">G702</option>
+        <option value="blue-pants">G750</option>
+        <option value="blue-pants">G760</option>
+        <option value="blue-pants">G770</option>
+        <option value="blue-pants">G801</option>
+        <option value="blue-pants">G850</option>
+        <option value="blue-pants">G901</option>
+        <option value="blue-pants">G903</option>
+        <option value="blue-pants">G905</option>
+    </select>
+</div>
+
+<div class="form-group">
+    <label>כמות:</label>
+    <input type="number" name="quantity" min="0" value="1">
+</div>
+<button type="reset" class="reset-btn">איפוס הטופס</button><!--כפתור איפוס הקלט-->
+<button class="button-link" type="submit">שלח הזמנה והירשם</button>
+           
+
+        </form>
+
+    </main>
+
+    <footer class="footer">
+        <p>שעות פתיחה: א'-ה' 09:00-18:00 | ו' 09:00-13:00</p>
+        <p>כתובת: רחוב התינוק השמח 18, עיר המתוקים</p>
+        <p><a href="about.html">לפרטים נוספים עלינו לחצו כאן</a></p>
+        <p>&copy כל הזכויות שמורות.</p>
+    </footer>
+
+</body>
+</html>
